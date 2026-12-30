@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Banner Image -->
-<img src="xA3ZMzcwqN.jpg" alt="Bloomy Spring Banner" width="100%"/>
+<img src="./banner.png" alt="Bloomy Spring Banner" width="100%"/>
 
 <!-- Badges -->
 <p align="center">
