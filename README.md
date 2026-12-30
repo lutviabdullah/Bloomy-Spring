@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Banner Image -->
-<img src="./banner.png" alt="Bloomy Spring Banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FCE7F3,50:FBCFE8,100:F9A8D4&height=180&section=header&text=Bloomy%20Spring&fontSize=42&fontColor=6B2D46&animation=fadeIn&fontAlignY=38&desc=Grow%20gently%2C%20bloom%20at%20your%20own%20pace&descAlignY=62&descSize=16&descColor=8C4360" alt="Bloomy Spring Banner" width="100%"/>
 
 <!-- Badges -->
 <p align="center">
