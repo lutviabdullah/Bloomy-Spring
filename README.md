@@ -1,162 +1,109 @@
 <div align="center">
 
-  <h1>🌱🌸 Bloomy - Behavioral Intelligence Apps</h1>
-  <p><strong>A Gamified Trilingual Mental Wellness, Behavioral Habit-Quest & Family Care Companion</strong></p>
-  <p><em>Blending behavioral science, living botanical micro-interactions, guided grounding tools, and seamless trilingual accessibility in React, Vite & Tailwind CSS.</em></p>
+<!-- Banner Image -->
+<img src="xA3ZMzcwqN.jpg" alt="Bloomy Spring Banner" width="100%"/>
 
-  <p>
-    <img src="https://img.shields.io/badge/React-18+-2E6F5E?style=for-the-badge&logo=react&logoColor=FAF9F6" alt="React" />
-    <img src="https://img.shields.io/badge/Vite-Frontend_Tooling-D97742?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-    <img src="https://img.shields.io/badge/Tailwind_CSS-Utility_Styling-182622?style=for-the-badge&logo=tailwindcss&logoColor=FAF9F6" alt="Tailwind CSS" />
-    <img src="https://img.shields.io/badge/i18n-Trilingual_+_IME-2E6F5E?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Trilingual i18n" />
-    <img src="https://img.shields.io/badge/Platform-Mobile_&_Desktop_SPA-D97742?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel SPA" />
-  </p>
+<!-- Badges -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Bloomy--Spring-v1.0.0-F9A8D4?style=for-the-badge&logoColor=6B2D46" alt="Version"/>
+  <img src="https://img.shields.io/badge/React-18-FBCFE8?style=for-the-badge&logo=react&logoColor=6B2D46" alt="React 18"/>
+  <img src="https://img.shields.io/badge/Tailwind--CSS-3-F472B6?style=for-the-badge&logo=tailwindcss&logoColor=FFFFFF" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/Vite-Fast-FCE7F3?style=for-the-badge&logo=vite&logoColor=6B2D46" alt="Vite"/>
+  <img src="https://img.shields.io/badge/Internationalized-EN%20%7C%20ID-F9A8D4?style=for-the-badge&logoColor=6B2D46" alt="i18n"/>
+</p>
 
-  <p>
-    <a href="#-vision--design-philosophy">Vision</a> •
-    <a href="#-system-architecture">Architecture</a> •
-    <a href="#-core-screens-explorer">6 Core Screens</a> •
-    <a href="#-interactive-modal-suite">11 Interactive Modals</a> •
-    <a href="#-botanical--tactile-ui-system">UI Kit</a> •
-    <a href="#-trilingual-i18n--ime-engine">i18n & IME</a> •
-    <a href="#-quickstart--deployment">Setup</a>
-  </p>
+<p align="center">
+  <em>🌸 "Grow gently, bloom at your own pace." A cozy mental wellness, self-care, and eco-habits companion app with interactive breathing guides, therapist bookings, mood tracking, petal confetti, and family support! 🍓</em>
+</p>
 
 </div>
 
 ---
 
-## 🪴 Vision & Design Philosophy
+## 🌸 Welcome to Bloomy Spring!
 
-Digital wellness platforms often fail in two predictable ways: they feel overly clinical and sterile, or they exclude multilingual households through rigid, single-language interfaces. **Bloomy Trilingual** bridges behavioral psychology, human-centered UI design, and accessible care navigation through four core principles:
+**Bloomy Spring** is an emotional wellness companion designed to make mental healthcare feel warm, approachable, and playful. Meet **Bloomy**, your tiny flower sprout mascot, who accompanies you through mood journaling, daily quests, calming breathing exercises, weekly reports, and therapist connections!
 
-1. **Living Botanical Feedback Loops:** Instead of intimidating streak counters or guilt-driven notifications, user progress nurtures an interactive visual ecosystem (`BloomyMascot`, `PottedPlant`, `MoodFace`, and `PetalConfetti`). Every completed wellness quest visibly grows your companion.
-2. **Low-Friction Emotional Regulation:** High-stress moments require immediate, zero-clutter tools. Dedicated modals (`BreathingModal` and `SosModal`) sit one tap away from the main shell for paced breathing and immediate grounding.
-3. **True Trilingual & Multi-Script Support:** Built from the ground up with full UI localization (`translations.js`), rich educational content dictionaries (`contentData.js`), and Input Method Editor composition helpers (`ime.js`) so users can journal and reflect naturally across languages.
-4. **Continuum from Self-Care to Professional & Family Support:** Connects daily self-guided habits (`HomeScreen`, `JournalScreen`) directly to structured family learning (`FamilyScreen`) and end-to-end therapist discovery, booking, waiting room, and live chat workflows (`TherapistsScreen`, `BookingScreen`).
+### ✨ Key Features at a Glance
+- **🌿 Meet Bloomy:** Animated mascot with custom mood states and interactive reactions (`BloomyMascot.jsx`).
+- **📖 Petal Journal & Mood Tracker:** Log your feelings with expressive face badges, notes, and celebratory **Petal Confetti** showers!
+- **🌬️ Breathing & Mindful Oasis:** Guided breathing exercise timer with swelling expansion circles and grounding sound cues.
+- **🌱 Eco Habits & Quests:** Gamified daily quests that connect mental wellbeing with caring for nature and your living space.
+- **💬 Direct Care & SOS:** Confidential crisis support, instant helpline access, and therapist live chat options.
+- **📅 Therapist Booking:** Browse registered therapists, book counseling slots, and enter comfortable waiting rooms.
+- **👨‍👩‍👧 Family Circle:** Shared progress, joint check-ins, and mutual encouragement milestones.
+- **🌏 Bilingual:** Full English & Indonesian translation system (`i18n/translations.js`).
 
 ---
 
-## 🧭 System Architecture
+## 🎀 The Color Palette & Aesthetic
 
-`App.jsx` acts as the central state orchestrator—managing active screen routing, language selection, persistent client storage (`storage.js`), audio feedback cues (`audio.js`), and an 11-modal overlay layer across both mobile (`StatusBar` + `BottomNav`) and desktop (`DesktopHeader`) viewports.
+Inspired by soft, blooming spring mornings and sweet strawberry pastries:
 
-```mermaid
-flowchart TD
-    subgraph Core["🧠 App.jsx State & Persistence Layer"]
-        STATE["Active Screen, User Quests & Mood State"]
-        I18N["🌐 i18n Engine<br/>(translations.js + contentData.js + ime.js)"]
-        UTILS["⚙️ Utilities<br/>(storage.js + audio.js)"]
-        DATA["📦 Seed Dataset<br/>(bloomyData.js)"]
-    end
+| Role | Hex Code | Purpose | Preview |
+| :--- | :--- | :--- | :--- |
+| **Blossom Cream** | `#FFF5F7` | Warm, calming background | ![#FFF5F7](https://via.placeholder.com/15/FFF5F7/000000?text=+) |
+| **Petal Pink** | `#FBCFE8` | Card containers, navigation pills | ![#FBCFE8](https://via.placeholder.com/15/FBCFE8/000000?text=+) |
+| **Strawberry Rose** | `#F9A8D4` | Primary buttons, active state indicators | ![#F9A8D4](https://via.placeholder.com/15/F9A8D4/000000?text=+) |
+| **Sweet Berry** | `#EC4899` | Highlights, heart icons, badges | ![#EC4899](https://via.placeholder.com/15/EC4899/000000?text=+) |
+| **Deep Plum** | `#6B2D46` | High-contrast typography, headings, borders | ![#6B2D46](https://via.placeholder.com/15/6B2D46/000000?text=+) |
 
-    subgraph Shell["📱 Responsive Navigation Shell"]
-        MOB["Mobile Shell<br/>(StatusBar + BottomNav)"]
-        DESK["Desktop Shell<br/>(DesktopHeader + LanguageSwitcher)"]
-    end
+---
 
-    subgraph Screens["🖥️ 6 Core Application Screens"]
-        S1["🌼 OnboardingScreen"]
-        S2["🏡 HomeScreen"]
-        S3["📓 JournalScreen"]
-        S4["🩺 TherapistsScreen"]
-        S5["📅 BookingScreen"]
-        S6["👨‍👩‍👧 FamilyScreen"]
-    end
+## 🗂️ Inside the Greenhouse (Architecture)
 
-    subgraph Modals["🪟 11 Interactive Overlay Modals"]
-        M1["Habits & Growth<br/>AddQuest • EcoHabits • Profile"]
-        M2["Calm & Crisis<br/>Breathing • SOS"]
-        M3["Care Journey<br/>TherapistDetail • TicketConfirmed • WaitingRoom • LiveChat"]
-        M4["Insights & Learning<br/>WeeklyReportPreview • CurriculumModule"]
-    end
-
-    DATA --> STATE
-    UTILS <--> STATE
-    I18N --> Shell
-    I18N --> Screens
-    I18N --> Modals
-    STATE --> Shell
-    Shell --> Screens
-    Screens <--> Modals
-
-    style Core fill:#FAF9F6,stroke:#182622,color:#182622
-    style Shell fill:#FAF9F6,stroke:#2E6F5E,color:#182622
-    style Screens fill:#2E6F5E,stroke:#182622,color:#FAF9F6
-    style Modals fill:#D97742,stroke:#182622,color:#FAF9F6
-
-sequenceDiagram
-    actor User
-    participant Home as 🏡 HomeScreen
-    participant Therapists as 🩺 TherapistsScreen
-    participant Booking as 📅 BookingScreen
-    participant Modals as 🪟 Care Modals
-    participant Storage as 💾 storage.js
-
-    User->>Home: Logs mood & completes daily quest
-    Home->>Modals: Triggers PetalConfetti + audio.js chime
-    Home->>Storage: Persists quest & plant growth state
-    User->>Therapists: Navigates via BottomNav / DesktopHeader
-    Therapists->>Modals: Opens TherapistDetailModal
-    User->>Booking: Selects specialist & appointment slot
-    Booking->>Modals: Displays TicketConfirmedModal
-    User->>Modals: Enters WaitingRoomModal -> LiveChatModal
-    Modals->>Storage: Saves session history & notes
-
-bloomytrilingual/
-├── index.html                        # HTML entry point & viewport metadata
-├── package.json                      # Project scripts & React/Vite/Tailwind dependencies
-├── package-lock.json                 # Deterministic dependency lockfile
-├── vite.config.js                    # Vite build & dev server configuration
-├── tailwind.config.js                # Custom color palette, typography & animation tokens
-├── postcss.config.js                 # PostCSS pipeline for Tailwind CSS
-├── vercel.json                       # SPA rewrite rules for clean client-side routing on Vercel
-└── src/
-    ├── main.jsx                      # React root mount
-    ├── index.css                     # Global styles, custom scrollbars & utility layers
-    ├── App.jsx                       # Root state machine, router & modal orchestrator
-    ├── data/
-    │   └── bloomyData.js             # Seed quests, therapist directory, eco-habits & defaults
-    ├── i18n/
-    │   ├── translations.js           # Trilingual UI string dictionary
-    │   └── contentData.js            # Localized wellness curriculum & reflection prompts
-    ├── screens/
-    │   ├── OnboardingScreen.jsx      # Welcome & language setup flow
-    │   ├── HomeScreen.jsx            # Daily quests, mood check-in & PottedPlant hub
-    │   ├── JournalScreen.jsx         # Multi-language reflective journaling
-    │   ├── TherapistsScreen.jsx      # Specialist directory & filtering
-    │   ├── BookingScreen.jsx         # Consultation scheduling & session launchpad
-    │   └── FamilyScreen.jsx          # Family wellness hub & curriculum browser
-    ├── components/
-    │   ├── feedback/
-    │   │   ├── BloomSwitch.jsx       # Tactile toggle control
-    │   │   ├── ModalSheet.jsx        # Responsive modal/bottom-sheet container
-    │   │   ├── PetalConfetti.jsx     # Celebration particle animation
-    │   │   ├── Toast.jsx             # Action confirmation notifications
-    │   │   └── UsageProgress.jsx     # Visual habit progress bar
-    │   ├── icons/
-    │   │   ├── BloomyMascot.jsx      # Brand mascot SVG component
-    │   │   ├── MoodFace.jsx          # Expressive mood state icons
-    │   │   ├── PottedPlant.jsx       # Growth-stage botanical SVG
-    │   │   └── TherapistAvatar.jsx   # Specialist avatar illustrations
-    │   ├── layout/
-    │   │   ├── BottomNav.jsx         # Mobile bottom tab navigation
-    │   │   ├── DesktopHeader.jsx     # Wide-viewport top navigation bar
-    │   │   ├── LanguageSwitcher.jsx  # Instant trilingual switcher
-    │   │   └── StatusBar.jsx         # Mobile status/context header
-    │   └── modals/
-    │       ├── AddQuestModal.jsx
-    │       ├── BreathingModal.jsx
-    │       ├── CurriculumModuleModal.jsx
-    │       ├── EcoHabitsModal.jsx
-    │       ├── LiveChatModal.jsx
-    │       ├── ProfileModal.jsx
-    │       ├── SosModal.jsx
-    │       ├── TherapistDetailModal.jsx
-    │       ├── TicketConfirmedModal.jsx
-    │       ├── WaitingRoomModal.jsx
-    │       └── WeeklyReportPreviewModal.jsx
-    └── utils/
-        ├── audio.js                  # Lightweight Web Audio / sound feedback helpers
-        ├── ime.js                    # IME composition event utilities
-        └── storage.js                # LocalStorage serialization & safe fallbacks
+```text
+Bloomy-Spring/
+├── public/                      # Static assets
+├── src/
+│   ├── components/
+│   │   ├── feedback/
+│   │   │   ├── BloomSwitch.jsx       # Cute blossom toggle switch
+│   │   │   ├── ModalSheet.jsx        # Soft bottom drawer sheets
+│   │   │   ├── PetalConfetti.jsx     # Celebratory falling cherry blossom petals
+│   │   │   ├── Toast.jsx             # Pastel toast notifications
+│   │   │   └── UsageProgress.jsx     # Flower growth & quest bar
+│   │   ├── icons/
+│   │   │   ├── BloomyMascot.jsx      # Animated SVG flower mascot
+│   │   │   ├── MoodFace.jsx          # Expressive hand-drawn emotions
+│   │   │   ├── PottedPlant.jsx       # Sprouting plant icons
+│   │   │   └── TherapistAvatar.jsx   # Friendly healthcare provider badges
+│   │   ├── layout/
+│   │   │   ├── BottomNav.jsx         # Mobile bottom bar navigation
+│   │   │   ├── DesktopHeader.jsx     # Responsive desktop top bar
+│   │   │   ├── LanguageSwitcher.jsx  # EN ⇆ ID translation selector
+│   │   │   └── StatusBar.jsx         # Cute health & quest status indicators
+│   │   └── modals/
+│   │       ├── AddQuestModal.jsx     # Add custom daily self-care goals
+│   │       ├── BreathingModal.jsx    # Guided deep breathing timer
+│   │       ├── CurriculumModuleModal.# Curated mental health learning modules
+│   │       ├── EcoHabitsModal.jsx    # Eco-conscious grounding habits
+│   │       ├── LiveChatModal.jsx     # Real-time message window with counselors
+│   │       ├── ProfileModal.jsx      # Mascot pet & user profile
+│   │       ├── SosModal.jsx          # Quick-access crisis support & hotlines
+│   │       ├── TherapistDetailModal. # Counselor bios, credentials & reviews
+│   │       ├── TicketConfirmedModal. # Appointment ticket receipts
+│   │       ├── WaitingRoomModal.     # Calming waiting room before sessions
+│   │       └── WeeklyReportPreview.  # Illustrated weekly wellness summary
+│   ├── screens/
+│   │   ├── OnboardingScreen.jsx      # Meet Bloomy & pick your goals
+│   │   ├── HomeScreen.jsx            # Daily hub, quests, and mascot interactions
+│   │   ├── JournalScreen.jsx         # Mood logging and thought journaling
+│   │   ├── TherapistsScreen.jsx      # Catalog of mental health professionals
+│   │   ├── BookingScreen.jsx         # Booking calendar and scheduler
+│   │   └── FamilyScreen.jsx          # Shared family wellness circle
+│   ├── data/
+│   │   └── bloomyData.js             # Static curriculum, therapists & quotes
+│   ├── i18n/
+│   │   ├── contentData.js            # Bilingual articles & resource content
+│   │   └── translations.js           # Localization dictionary (EN & ID)
+│   ├── utils/
+│   │   ├── audio.js                  # Grounding chime sounds
+│   │   ├── storage.js                # LocalStorage state persistence
+│   │   └── ime.js                    # Input helper utilities
+│   ├── App.jsx                       # Main navigation router & screen manager
+│   ├── index.css                     # Tailwind directives and custom animations
+│   └── main.jsx                      # App entry
+├── tailwind.config.js                # Custom pastel color extended config
+├── vite.config.js                    # Fast bundler setup
+└── package.json                      # Project dependencies
